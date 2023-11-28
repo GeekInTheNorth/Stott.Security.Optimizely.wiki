@@ -4,8 +4,21 @@ Stott Security is a web security tool for Optimizely CMS 12+ that puts the manag
 
 Currently supported headers include:
 
-- Content Security Policy
+- Content-Security-Policy
+- Cross-Origin-Embedder-Policy
+- Cross-Origin-Opener-Policy
+- Cross-Origin-Resource-Policy
+- Strict-Transport-Security
+- Referrer-Policy
+- X-Content-Type-Options
+- X-XSS-Protection
+- X-Frame-Options
 
-### Content Security Policy
+Headers being introduced in v2.0.0 (In Beta)
 
-The Content Security Policy is a set of instructions for the web browser that define how the website can be consumed and what it can consume. This provides a layer of protection against Cross-site scripting (XSS) and Clickjacking attacks.
+- Access-Control-Allow-Credentials
+- Access-Control-Allow-Headers
+- Access-Control-Allow-Methods
+- Access-Control-Allow-Origin
+- Access-Control-Expose-Headers
+- Access-Control-Max-Age
