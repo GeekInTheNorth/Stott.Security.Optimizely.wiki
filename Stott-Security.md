@@ -1,6 +1,6 @@
 ## Introduction
 
-Stott Security is a web security tool for Optimizely CMS 12+ that puts the management of key security headers into the hands of CMS Administrators.  The administrators are empowered to update security headers without needing the intervention of a development team or a software deployment.  Each configuration change to the security headers through this module is full audited, with each change being attributed to the person who made that change.
+Stott Security is a web security tool for Optimizely CMS 12+ that puts the management of key security headers into the hands of CMS Administrators.  The administrators are empowered to update security headers without needing the intervention of a development team or a software deployment.  Each configuration change to the security headers through this module is fully audited, with each change being attributed to the person who made that change.
 
 Currently supported headers include:
 
